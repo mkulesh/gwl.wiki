@@ -71,7 +71,13 @@ QTINC=/usr/lib64/qt-3.3/include
 ```
 * On some systems like Fedora 25, you need to install `redhat-rpm-config` which is required by some of the `qt` switches.
 
-If all these tools are installed, go to [gwl/source](https://github.com/mkulesh/gwl/tree/master/source) and make:
+If all these tools are installed, go to [gwl/source](https://github.com/mkulesh/gwl/tree/master/source) and make both `qwt`library and `gwlPlot`
 ```
 make qwtplot
+```
+
+Go to [gwl/solutions/Examples](https://github.com/mkulesh/gwl/tree/master/solutions/Examples) directory and run the test script `exmDelta` again
+```
+cd ../solutions/Examples
+./exmDelta
 ```
