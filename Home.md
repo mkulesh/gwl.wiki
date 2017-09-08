@@ -55,3 +55,23 @@ The script calculates wavelet transform of a delta-functon, but logs that "../..
 gnuplot -p exmDelta.plt
 ```
 
+## Build the graphical plotting program
+To build the `gwlPlot`, the graphical plotting program, following software shall be installed on your workstation:
+* `qt3` and `qt3-devel` packages. To ensure that `qt3` is installed, check the parameters:
+```
+setenv | grep QT
+```
+You shall have something like this:
+```
+QT_QPA_PLATFORMTHEME=qgnomeplatform
+QTDIR=/usr/lib64/qt-3.3
+QTLIB=/usr/lib64/qt-3.3/lib
+QT_IM_MODULE=ibus
+QTINC=/usr/lib64/qt-3.3/include
+```
+* On some systems like Fedora 25, you need to install `redhat-rpm-config` which is required by some of the `qt` switches.
+
+If all these tools are installed, go to [gwl/source](https://github.com/mkulesh/gwl/tree/master/source) and make:
+```
+make qwtplot
+```
